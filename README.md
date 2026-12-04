@@ -52,7 +52,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | Author | [IBM](https://github.com/carbon-design-system/carbon/tree/main/packages/icons) |
 | License | Apache 2.0 (`Apache-2.0`) |
 | Category | UI 16px / 32px |
-| Upstream version | 11.92.0 |
+| Upstream version | 11.93.0 |
 | Grid height | 32px |
 | Colors | Monotone (uses `currentColor`) |
 | Tags | Precise Shapes, Has Padding |
